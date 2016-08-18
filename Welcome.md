@@ -2,15 +2,21 @@ Welcome to the jgmongo wiki!
 Jgmongo
 is a Java  Object Mapper for MongoDB 
 
-it is easy 
-**1. Add to pom.xml**
+# Install 
+**1.Add to pom.xml**
 
-    `    <repositories>`
-		`<repository>`
-		    `<id>jitpack.io</id>`
-		    `<url>https://jitpack.io</url>`
-		`</repository>`
-	`</repositories>`
+    <repositories>
+
+		<repository>
+
+		  <id>jitpack.io</id>
+
+		   <url>https://jitpack.io</url>
+
+		</repository>
+
+	</repositories>
+
       
     <dependencies>
          <dependency>
@@ -59,7 +65,7 @@ public class Paises extends GenericBeans  {
 ## **A. For Java Standar Edition**
 
 
-**a.1. Create Facade**
+## a.1 Create Facade
 
 public class PaisesFacade extends AbstractFacade<Paises>{
 
@@ -93,9 +99,13 @@ public class PaisesFacade extends AbstractFacade<Paises>{
 
 ## **B. For Java Enterprise Edition**
 ### **b.1 Create  MongoClientProvider**
+
 @Singleton
+
 @ConcurrencyManagement(ConcurrencyManagementType.CONTAINER)
+
 public class MongoClientProvider {
+
     private MongoClient mongoClient = null;
 		
 	@Lock(LockType.READ)
@@ -145,4 +155,28 @@ public class PaisesFacade extends AbstractFacade<Paises> {
 
     }
 
+}
+
+**b.3 Example**
+
+@Named
+
+@ViewScoped
+
+public class PaisesController implements Serializable {
+
+@Inject
+
+PaisesFacade paisesFacade;
+
+public Boolean save(Paises paises){
+
+   return paisesFacade.save(paises);
+
+}
+
+
+public List<Paises> getPaises(){ 
+
+   return paisesFacade.findAll(new Document());
 }
