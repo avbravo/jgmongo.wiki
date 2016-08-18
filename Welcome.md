@@ -60,6 +60,7 @@ public class Paises extends GenericBeans  {
 
 
 **a.1. Create Facade**
+
 public class PaisesFacade extends AbstractFacade<Paises>{
 
     public PaisesFacade( ){
@@ -75,6 +76,7 @@ public class PaisesFacade extends AbstractFacade<Paises>{
 }
 
 **a.2 Example**
+
    PaisesFacade paisesFacade =new PaisesFacade();
         
         Paises paises = new Paises();
@@ -114,18 +116,33 @@ public class MongoClientProvider {
 }
 
 ### b.2 Facade
+
 @Stateless
+
 public class PaisesFacade extends AbstractFacade<Paises> {
+
+
    @EJB
+
     MongoClientProvider mongoClientProvider;
+
+
     List<Paises> list = new ArrayList<>();
+
     Paises paises = new Paises();
 
   @Override
+
     protected MongoClient getMongoClient() {
+
         return mongoClientProvider.getMongoClient();
+
     }
+
     public PaisesFacade() {      
+
         super(Paises.class, "mydatabase", "paises");
+
     }
+
 }
