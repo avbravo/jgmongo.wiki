@@ -55,7 +55,11 @@ public class Paises extends GenericBeans  {
     } 
 }
 
-**3. Create Facade**
+
+## **A. For Java Standar Edition**
+
+
+**a.1. Create Facade**
 public class PaisesFacade extends AbstractFacade<Paises>{
 
     public PaisesFacade( ){
@@ -70,7 +74,7 @@ public class PaisesFacade extends AbstractFacade<Paises>{
     
 }
 
-## **A. For Java Standar Edition**
+**a.2 Example**
    PaisesFacade paisesFacade =new PaisesFacade();
         
         Paises paises = new Paises();
