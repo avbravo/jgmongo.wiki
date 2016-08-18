@@ -65,7 +65,7 @@ public class Paises extends GenericBeans  {
 ## **A. For Java Standar Edition**
 
 
-## a.1 Create Facade
+## Create Facade
 
 public class PaisesFacade extends AbstractFacade<Paises>{
 
@@ -81,7 +81,7 @@ public class PaisesFacade extends AbstractFacade<Paises>{
     
 }
 
-**a.2 Example**
+** Example**
 
    PaisesFacade paisesFacade =new PaisesFacade();
         
@@ -98,7 +98,7 @@ public class PaisesFacade extends AbstractFacade<Paises>{
         });
 
 ## **B. For Java Enterprise Edition**
-### **b.1 Create  MongoClientProvider**
+### **Create  MongoClientProvider**
 
 @Singleton
 
@@ -125,39 +125,39 @@ public class MongoClientProvider {
 		
 }
 
-### b.2 Facade
+### Create Facade
 
 @Stateless
 
 public class PaisesFacade extends AbstractFacade<Paises> {
 
 
-   @EJB
+    @EJB
 
-    MongoClientProvider mongoClientProvider;
+     MongoClientProvider mongoClientProvider;
 
 
-    List<Paises> list = new ArrayList<>();
+     List<Paises> list = new ArrayList<>();
 
-    Paises paises = new Paises();
+     Paises paises = new Paises();
 
-  @Override
+   @Override
 
     protected MongoClient getMongoClient() {
 
-        return mongoClientProvider.getMongoClient();
+         return mongoClientProvider.getMongoClient();
 
     }
 
     public PaisesFacade() {      
 
-        super(Paises.class, "mydatabase", "paises");
+         super(Paises.class, "mydatabase", "paises");
 
     }
 
 }
 
-**b.3 Example**
+**Example**
 
 @Named
 
@@ -171,12 +171,12 @@ PaisesFacade paisesFacade;
 
 public Boolean save(Paises paises){
 
-   return paisesFacade.save(paises);
+       return paisesFacade.save(paises);
 
 }
 
 
 public List<Paises> getPaises(){ 
 
-   return paisesFacade.findAll(new Document());
+      return paisesFacade.findAll(new Document());
 }
