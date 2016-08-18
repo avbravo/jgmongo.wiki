@@ -22,8 +22,11 @@ it is easy
 
 
 **2. Create beans**
+
 @Getter
+
 @Setter
+
 public class Paises extends GenericBeans  {
  
     @SerializedName("Siglas")
@@ -35,22 +38,14 @@ public class Paises extends GenericBeans  {
     
 
     public Document toDocument(Paises paises) {
-        Document doc = new Document();
-        try {                        
-            doc = Document.parse(getGson().toJson(paises));
-        } catch (Exception e) {
-            System.out.println("toDocument() " + e.getLocalizedMessage());
-        }
+        Document doc = new Document();                 
+        doc = Document.parse(getGson().toJson(paises));    
         return doc;
     }
 
     public Paises toPojo(Document doc) {
-        Paises paises = new Paises();
-        try {
-             paises = (Paises) fromJsontoPojo(doc.toJson(), new Paises().getClass());
-        } catch (Exception e) {
-            System.out.println("toPojo() " + e.getLocalizedMessage());
-        }
+        Paises paises = new Paises();   
+        paises = (Paises) fromJsontoPojo(doc.toJson(), new Paises().getClass());
         return paises;
     }
 
