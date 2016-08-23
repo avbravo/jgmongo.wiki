@@ -1,0 +1,43 @@
+Query
+
+{| class="wikitable"
+! Método
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+|-
+| T findById(T t2)
+| style="text-align: center;" | paises = paisesFacade.findById(paises);
+| style="text-align: right;" | Busca el documento por la llave primaria.
+|-
+|  T find(String key, String value)
+| style="text-align: center;" | paises = paisesFacade.find("Siglas", "cu");
+| style="text-align: right;" | Busca en un documento por la condición que se especifique
+|-
+| T find(String key, Integer  value)
+| style="text-align: center;" |paises = paisesFacade.find("Id", 0);
+| style="text-align: right;" | Busca atributo entero
+|-
+| List<T> findAll(Document... docSort) 
+| style="text-align: center;" | List<Paises> list = paisesFacade.findAll();
+| style="text-align: right;" | Devuelve todos los documentos
+|-
+| List<T> findAll(Document... docSort) 
+| style="text-align: center;" | List<Paises> list = paisesFacade.findAll(new Document("Siglas","pa");
+| style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente por pais
+|-
+| col 3 is
+| style="text-align: center;" | right-aligned
+| style="text-align: right;" | $1
+|-
+| col 3 is
+| style="text-align: center;" | right-aligned
+| style="text-align: right;" | $1
+|-
+| col 3 is
+| style="text-align: center;" | right-aligned
+| style="text-align: right;" | $1
+
+
+
+
+|}
