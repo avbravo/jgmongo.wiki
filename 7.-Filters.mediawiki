@@ -3,3 +3,29 @@ Guia de referencias de Filters en MongoDB
 http://mongodb.github.io/mongo-java-driver/3.0/builders/filters/
 
 
+==List<T> findBy(Bson filter,Document... docSort)  ==
+Implementa Filters
+
+{| class="wikitable"
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+|-
+| style="text-align: center;" | Bson filter =Filters.eq("Pais","Cuba");
+List< Paises > list =paisesFacade.findBy(filter);
+| style="text-align: right;" | Busca el documento con Pais = Cuba sin ordenar
+
+|-
+| style="text-align: center;" | Bson filter =Filters.eq("Logo","");
+List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
+| style="text-align: right;" | Filtra todos los documentos con Logo = “” y los ordena por país.
+
+|-
+| style="text-align: center;" |Bson filter =Filters.and(Filters.eq("Logo",""), Filters.eq("Poblacion",8579));
+List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
+| style="text-align: right;" | AND
+Busca por la condicion Logo = “” y Poblacion =8579
+
+
+
+
+|}
