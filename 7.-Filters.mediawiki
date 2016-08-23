@@ -39,7 +39,7 @@ Implementa Filters
      Filters.eq("Poblacion",4567),
       Filters.or(
        Filters.eq("Pais", "España"),
-       Filters.lt("Siglas", "cu")
+       Filters.eq("Siglas", "cu")
       )//or
    ) //or
 );//and
