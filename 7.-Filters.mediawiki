@@ -84,7 +84,7 @@ Implementa Filters
 
 == Información de Referencia ==
 
-=== Comparación ====
+=== Comparación ===
 {| class="wikitable"
 !Metodo
 ! style="text-align: center;" | Descripción
@@ -115,7 +115,7 @@ Implementa Filters
 
 |}
 
-=== LOGICAL ====
+=== Logical ===
 {| class="wikitable"
 !Metodo
 ! style="text-align: center;" | Descripción
@@ -133,18 +133,20 @@ Implementa Filters
 | style="text-align: center;" | Joins filters with a logical NOR and selects all documents that fail to match both filters.
 |}
 
-
-
-
-
-Arrays
-
-all
-Matches arrays that contain all elements specified in the query
-elemMatch
- Selects documents if element in the array field matches all the specified $elemMatch conditions
-size
-Selects documents if the array field is a specified size
+=== Arrays ===
+{| class="wikitable"
+!Metodo
+! style="text-align: center;" | Descripción
+|-
+|all
+| Matches arrays that contain all elements specified in the query
+|-
+|elemMatch
+| Selects documents if element in the array field matches all the specified $elemMatch conditions
+|-
+|size
+|Selects documents if the array field is a specified size
+|}
 
 
 Elements
