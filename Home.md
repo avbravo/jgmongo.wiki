@@ -7,6 +7,38 @@ Java  Object Mapper for MongoDB
 
 It works similar to JPA, 
 <a href="https://github.com/avbravo/jgmongo/wiki">visit Wiki for Documentation</a>
+
+**## Indice**
+ [00.Dependencias](https://github.com/avbravo/jgmongo/wiki/00.-Dependencias)
+
+ [01. Definir Entity](https://github.com/avbravo/jgmongo/wiki/01.-Definir-Entity)
+
+ [02. Facade Java Enterprise Edition](https://github.com/avbravo/jgmongo/wiki/02.-Facade-Java-Enterprise-Edition)
+
+[03. Facade Java Standar Edition](https://github.com/avbravo/jgmongo/wiki/03.-Facade-Java-Standar-Edition)
+
+[04. Insert](https://github.com/avbravo/jgmongo/wiki/04.-Insert)
+
+[05. Query](https://github.com/avbravo/jgmongo/wiki/05.-Query)
+
+[06. Helpers](https://github.com/avbravo/jgmongo/wiki/06.-Helpers)
+
+[07. Filters](https://github.com/avbravo/jgmongo/wiki/07.-Filters)
+
+[08. Remove](https://github.com/avbravo/jgmongo/wiki/08.-Remove)
+
+[09. Update](https://github.com/avbravo/jgmongo/wiki/09.-Update)
+
+[10. CreateIndex](https://github.com/avbravo/jgmongo/wiki/10.-CreateIndex)
+
+***
+
+
+
+
+
+
+
 # JGMongo
 **1.Add to pom.xml**
 
