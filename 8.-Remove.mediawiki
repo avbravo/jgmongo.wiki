@@ -1,0 +1,25 @@
+=== Remove ===
+----
+=== Delete ===
+
+{| class="wikitable"
+!Método
+!Ejemplo
+!Descripción
+|-
+|Boolean deleteOne(Document doc)
+|paisesFacade.deleteOne(paises.toDocument());
+|Elimina el documento
+|-
+|Integer deleteMany(Document doc)
+|paisesFacade.deleteMany(paises.toDocument());
+|Elimina todos los documentos que tengan esa condición
+|-
+|Integer deleteAll()
+|paisesFacade.removeAll();
+|Elimina todos los documentos de una colección
+|-
+|Boolean drop()
+|paisesFacade.drop();
+|Elimina la colección
+|}
