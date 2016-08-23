@@ -1,0 +1,81 @@
+=== Update ===
+Actualizar los documentos
+
+
+----
+===Integer update(T t2) ===
+
+{| class="wikitable"
+!Método
+!Descripción
+|-
+|paisesFacade.update(paises);
+|Actualiza el país, busca internamente la llave primaria y actualiza el documento.
+|}
+
+=== Integer updateOne(Document docSearch, Document docUpdate) ===
+
+{| class="wikitable"
+!Método
+!Descripción
+|-
+|paisesFacade.updateOne(new Document("Siglas","es"),new Document("$set", new Document("Logo","http://www.myfoto.com")));
+|Actualiza el documento en base al documento de búsqueda de la siglas del país es Pa, y reemplaza el logo.
+|-
+| paisesFacade.updateOne(new Document("Siglas","es"),
+    new Document("$set", new Document("Logo","http://www.myfoto.com")
+   .append("Poblacion",86)));
+|Actualiza el Logo y la Población, en base a Documento de búsqueda y documento complejo.
+|-
+| paisesFacade.updateOne(new Document("Continente.idContinente","5").append(“Activo”,”si),
+    new Document("$set", new Document("Logo","http://www.myfoto.com")
+   .append("Poblacion",86)));
+|Actualiza el Logo y la Población, en base a Documento de búsqueda por Continente.idContinente = 5 y Activo=si documento complejo.
+|}
+
+=== Integer updateMany(Document docSearch, Document docUpdate) ===
+
+{| class="wikitable"
+!Método
+!Descripción
+|-
+|paisesFacade.updateMany(new Document("Pais","Cuba"),
+  new Document("$set", new Document("Logo","http://www.myfoto.com")
+  .append("Poblacion",186)));
+|Actualiza múltiples documentos. Todos los documentos que tienen Pais = Cuba se actualiza el Logo y la Población.
+|-
+|paisesFacade.updateMany(new Document("Pais","Cuba").append(“Activo”,”si”),
+    new Document("$set", new Document("Logo","http://www.myfoto.com")
+   .append("Poblacion",186)));
+|Actualiza múltiples documentos. Todos los documentos que tienen Pais = Cuba y Activo = si.
+Se actualiza el Logo y la Población.
+|}
+
+=== ReplaceOne ===
+==== Integer replaceOne(String key, String value, Document docUpdate)  ====
+{| class="wikitable"
+!Método
+!Descripción
+|-
+| paisesFacade.replaceOne("Siglas","cu2",
+    new Document("Logor","http://www.myfoto.com")
+   .append("Poblacion",186));
+|Reemplaza un documento por otro con contenido diferente. 
+El contenido anterior del documento era {Pais, Siglas, Logo,Poblacion }, busca el documento especificado si lo encuentra  pais con las siglas su y al aplicar el  replaceOne() queda con la estructura nueva
+{ Logo,Poblacion}, elimando los campos anteriores. El id que genera MongoDB nunca se cambia.
+|}
+
+=== Integer replaceOne(Bson search, Document docUpdate) { ===
+
+{| class="wikitable"
+!Método
+!Descripción
+|-
+|Bson filter =Filters.eq("Pais","Cuba");
+paisesFacade.replaceOne(filter,
+    new Document("Logor","http://www.myfoto.com")
+   .append("Poblacion",186));
+|Reemplaza un documento por otro con contenido diferente. 
+El contenido anterior del documento era {Pais, Siglas, Logo,Poblacion }, busca por el Filter especificado si lo encuentra  pais con las siglas su y al aplicar el  replaceOne() queda con la estructura nueva
+{ Logo,Poblacion}, elimando los campos anteriores. El id que genera MongoDB nunca se cambia.
+|}
