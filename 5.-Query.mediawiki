@@ -16,28 +16,63 @@ Query
 | T find(String key, Integer  value)
 | style="text-align: center;" |paises = paisesFacade.find("Id", 0);
 | style="text-align: right;" | Busca atributo entero
+|}
+{| class="wikitable"
+! Método
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
 |-
-| List<T> findAll(Document... docSort) 
-| style="text-align: center;" | List<Paises> list = paisesFacade.findAll();
+| List< T > findAll(Document... docSort) 
+| style="text-align: center;" | List < Paises > list = paisesFacade.findAll();
 | style="text-align: right;" | Devuelve todos los documentos
 |-
-| List<T> findAll(Document... docSort) 
-| style="text-align: center;" | List<Paises> list = paisesFacade.findAll(new Document("Siglas","pa");
+| 
+| style="text-align: center;" | List < Paises > list = paisesFacade.findAll(new Document("Siglas","pa");
 | style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente por pais
+|}
+{| class="wikitable"
+! Método
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
 |-
-| col 3 is
-| style="text-align: center;" | right-aligned
-| style="text-align: right;" | $1
+| List< T > findBy(Document doc, Document... docSort)
+| style="text-align: center;" | ---
+| style="text-align: right;" |Document doc representa al Documento a buscar. docSort opcional Documento a ordenar. Retorna un List < T >
 |-
-| col 3 is
-| style="text-align: center;" | right-aligned
-| style="text-align: right;" | $1
+| 
+| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document("Siglas", "cu") );
+| style="text-align: right;" |Busca los documentos que coincidan con Siglas = cu  sin ordenar
 |-
-| col 3 is
-| style="text-align: center;" | right-aligned
-| style="text-align: right;" | $1
+| 
+| style="text-align: center;" |List< Paises > list =paisesFacade.findBy(new Document("Siglas", "cu") , new Document(“Pais”,1));
+| style="text-align: right;" |Busca los documentos que coincidan con Siglas = cu ordenado por Pais
 
+|-
+|
+| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document("Continente.Idcontinente", "5") );
+| style="text-align: right;" | Busca en el documento embebido sin ordenar
+|-
+|
+| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document("Continente.Idcontinente", "5") , new Document(“Pais”, 1));
+| style="text-align: right;" |Busca en el documento embebido ordenado por Pais
 
+|-
+|
+| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document(“Poblacion”, new Document("$gt", 500) );
+| style="text-align: right;" |Busca en el documento los que la población sea mayor de 500 sin ordenar
+|-
+|
+| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document(“Poblacion”, new Document("$gt", 500) ,new Document("Pais",1));
+| style="text-align: right;" |Busca en el documento los que la población sea mayor de 500 ordenado por Pais
 
+|-
+|
+| style="text-align: center;" | List < Paises > list =paisesFacade.findBy(new Document(“Poblacion”, new Document("$lt", 200) );
+| style="text-align: right;" |Busca en el documento los que la población sea menor de 200
+
+|-
+|
+| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document(“Poblacion”, new Document("$eq", 800) );
+| style="text-align: right;" |Busca en el documento los que la población sea igual a 800
 
 |}
