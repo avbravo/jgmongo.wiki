@@ -72,7 +72,24 @@ Query
 
 |-
 |
-| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document(“Poblacion”, new Document("$eq", 800) );
+| style="text-align: center;" | List< Paises > list =paisesFacade.findBy(new Document("Poblacion", new Document("$eq", 800) );
 | style="text-align: right;" |Busca en el documento los que la población sea igual a 800
 
+|}
+{| class="wikitable"
+! Método
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+|-
+| List< T > findLike(String key, String value, Document... docSort)
+| style="text-align: center;" | 
+| style="text-align: right;" |
+|-
+| 
+| style="text-align: center;" | List< Paises > list = paisesFacade.findByLike(“Pais”, “pan”);
+| style="text-align: right;" |Funciona como el  like "%s" en SQL busca un Pais que inicie con pan
+|-
+| 
+| style="text-align: center;" |List< Paises > list = paisesFacade.findByLike(“Pais”,“pan”,new Document(“Pais”,1));
+| style="text-align: right;" |Funciona como el  like "%s" en SQL busca Documentos donde el campo Pais inicie por pan y ordena  el resultado
 |}
