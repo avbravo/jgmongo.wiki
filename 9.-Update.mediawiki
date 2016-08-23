@@ -47,10 +47,10 @@ Actualizar los documentos
 |paisesFacade.updateMany(new Document("Pais","Cuba").append(“Activo”,”si”),
     new Document("$set", new Document("Logo","http://www.myfoto.com")
    .append("Poblacion",186)));
-
-|}
-Actualiza múltiples documentos. Todos los documentos que tienen Pais = Cuba y Activo = si.
+|Actualiza múltiples documentos. Todos los documentos que tienen Pais = Cuba y Activo = si.
 Se actualiza el Logo y la Población.
+|}
+
 
 
 === ReplaceOne ===
