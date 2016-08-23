@@ -36,17 +36,17 @@ Busca por la condicion Logo = “” y Poblacion =8579
 
 |-
 |Bson filter =Filters.and(
+    Filters.or(
+    Filters.eq("Poblacion", 8579),
+     Filters.eq("Poblacion",4567),
       Filters.or(
-        Filters.eq("Poblacion", 8579),
-          Filters.eq("Poblacion",4567),
-          Filters.or(
-            Filters.eq("Pais", "España"),
-            Filters.lt("Siglas", "cu")
-          )//or
-      ) //or
+       Filters.eq("Pais", "España"),
+       Filters.lt("Siglas", "cu")
+      )//or
+   ) //or
 );//and
-| style="text-align: center;" |List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
-| style="text-align: right;" | Busca Poblacion 8579 o Población 4567  o Pais = España o Siglas = cu
+| List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
+|  Busca Población 8579 o Población 4567  o País = España o Siglas = cu
 
 |}
 
