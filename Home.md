@@ -1,12 +1,12 @@
-Welcome to the jgmongo wiki!
-Jgmongo
-is a Java  Object Mapper for MongoDB 
------------------------------------------------------
-Basado en Java Driver for MongoDB
-https://docs.mongodb.com/getting-started/java/client/
+# JGMmongo
+Java  Object Mapper for MongoDB
 
-GSon
------------------------------------------------------
+#Based in:
+* Java Driver for MongoDB 
+* GSon
+
+It works similar to JPA, 
+<a href="https://github.com/avbravo/jgmongo/wiki">visit Wiki for Documentation</a>
 # JGMongo
 **1.Add to pom.xml**
 
@@ -27,43 +27,54 @@ GSon
          <dependency>
 	    <groupId>com.github.avbravo</groupId>
 	    <artifactId>jgmongo</artifactId>
-	    <version>0.1</version>
+	    <version>0.3</version>
 	</dependency>
     </dependencies>
 
-
 **2. Create beans**
+
 
 @Getter
 
 @Setter
 
-public class Paises extends GenericBeans  {
- 
-    @SerializedName("Siglas")
-    private String siglas;
-    @SerializedName("Pais")
-    private String pais;
-    @SerializedName("Logo")
-    private String logo;
-    
+public class Paises extends GenericBeans {
 
-    public Document toDocument(Paises paises) {
-        Document doc = new Document();                 
-        doc = Document.parse(getGson().toJson(paises));    
-        return doc;
+    @Id  
+    
+    @SerializedName("Siglas")
+    
+    private String siglas;
+    
+    @SerializedName("Pais")
+    
+    private String pais;
+    
+    @SerializedName("Logo")
+    
+    private String logo;
+   
+
+     public Document toDocument(Paises paises) { 
+    
+        return toDoc(paises);
+        
     }
 
-    public Paises toPojo(Document doc) {
-        Paises paises = new Paises();   
-        paises = (Paises) fromJsontoPojo(doc.toJson(), new Paises().getClass());
-        return paises;
+    public Paises toPojo(Document doc) { 
+    
+        return (Paises) toJava(doc, Paises.class);
+        
     }
 
     @Override
+    
     public String toString() {
+    
         return "Paises{" + "siglas=" + siglas + ", pais=" + pais + '}';
-    } 
+        
+    }
+    
 }
 
 
@@ -97,7 +108,7 @@ public class PaisesFacade extends AbstractFacade<Paises>{
         //save document
         paisesFacade.save(paises);
         //list all document
-        List<Paises> list = paisesFacade.findAll(new Document());
+        List<Paises> list = paisesFacade.findAll();
         list.stream().forEach((p) -> {
             System.out.println(p.toString());
         });
@@ -142,10 +153,6 @@ public class PaisesFacade extends AbstractFacade<Paises> {
      MongoClientProvider mongoClientProvider;
 
 
-     List<Paises> list = new ArrayList<>();
-
-     Paises paises = new Paises();
-
    @Override
 
     protected MongoClient getMongoClient() {
@@ -183,5 +190,5 @@ public Boolean save(Paises paises){
 
 public List<Paises> getPaises(){ 
 
-      return paisesFacade.findAll(new Document());
+      return paisesFacade.findAll();
 }
