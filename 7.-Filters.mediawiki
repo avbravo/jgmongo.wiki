@@ -87,50 +87,50 @@ Implementa Filters
 === Comparación ===
 {| class="wikitable"
 !Metodo
-! style="text-align: center;" | Descripción
+!Descripción
 |-
 |eq
-| style="text-align: center;" | Matches values that are equal to a specified value.
+|Matches values that are equal to a specified value.
 |-
 |gt
-| style="text-align: center;" | Matches values that are greater than a specified value.
+| Matches values that are greater than a specified value.
 |-
 |gte
-| style="text-align: center;" | Matches values that are greater than or equal to a specified value.
+| Matches values that are greater than or equal to a specified value.
 |-
 |lt
-| style="text-align: center;" |Matches values that are less than a specified value
+|Matches values that are less than a specified value
 |-
 |lte
-| style="text-align: center;" |  Matches values that are less than or equal to a specified value.
+|Matches values that are less than or equal to a specified value.
 |-
 |ne
-| style="text-align: center;" |Matches all values that are not equal to a specified value.
+|Matches all values that are not equal to a specified value.
 |-
 |in
-| style="text-align: center;" | Matches any of the values specified 
+| Matches any of the values specified 
 |-
 |nin
-| style="text-align: center;" | Matches none of the values specified in an array
+|Matches none of the values specified in an array
 
 |}
 
 === Logical ===
 {| class="wikitable"
 !Metodo
-! style="text-align: center;" | Descripción
+! Descripción
 |-
 |and 
-| style="text-align: center;" | Joins filters with a logical AND and selects all documents that match the conditions of both filters.
+| Joins filters with a logical AND and selects all documents that match the conditions of both filters.
 |-
 |or
-| style="text-align: center;" | Joins filters with a logical OR and selects all documents that match the conditions of either filters.
+|Joins filters with a logical OR and selects all documents that match the conditions of either filters.
 |-
 |not
-| style="text-align: center;" | Inverts the effect of a query expression and selects documents that do not match the filter.
+| Inverts the effect of a query expression and selects documents that do not match the filter.
 |-
 |nor 
-| style="text-align: center;" | Joins filters with a logical NOR and selects all documents that fail to match both filters.
+| Joins filters with a logical NOR and selects all documents that fail to match both filters.
 |}
 
 === Arrays ===
