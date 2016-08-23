@@ -1,4 +1,5 @@
 **Crear el Singleton MongoProvider**
+Permitira administrar las conexiones 
 
 import javax.annotation.PostConstruct;
 
@@ -36,7 +37,9 @@ public class MongoClientProvider {
 }
 
 
+
 **Crear el Facade**
+
 
 import com.avbravo.rosterplay.entity.Paises;
 
@@ -65,18 +68,29 @@ import org.bson.Document;
  * @author avbravo
  */
 @Stateless
+
 public class PaisesFacade extends AbstractFacade<Paises> {
+
    @EJB
+
     MongoClientProvider mongoClientProvider;
+
     List<Paises> list = new ArrayList<>();
+
     Paises paises = new Paises();
 
+
   @Override
+
     protected MongoClient getMongoClient() {
+
         return mongoClientProvider.getMongoClient();
+
     }
+
     public PaisesFacade() {      
-        super(Paises.class, "fantasy", "paises");
+
+        super(Paises.class, "fmydatabasae", "paises");
     }
 
  
