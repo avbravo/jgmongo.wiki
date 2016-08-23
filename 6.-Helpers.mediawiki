@@ -1,0 +1,20 @@
+==Helpers==
+=== Usa busquedas con filtros ===
+
+==  List<T> helpers(String predicate, String key, String value,Document... docSort) ==
+=== Permite usar funciones en las busquedas ===
+
+{| class="wikitable"
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+
+|-
+| style="text-align: center;" |list = paisesFacade.helpers("eq","Pais",pais)
+| style="text-align: right;" |predicate eq,gt.lt Busca que sean iguales Se puede ordenar el resultado
+|-
+| style="text-align: center;" |list = paisesFacade.helpers(“eq”,”provincias.provincia”,”Los Santos”)
+| style="text-align: right;" |Buscar documento embebido
+|-
+| style="text-align: center;" |list =  paisesFacade.helpers("lt","Poblacion", “200”,new Document("Pais",1));
+| style="text-align: right;" |Busca la población menor de 200 ordenado por Pais
+|}
