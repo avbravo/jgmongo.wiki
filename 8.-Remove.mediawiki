@@ -16,7 +16,7 @@
 |Elimina todos los documentos que tengan esa condición
 |-
 |Integer deleteAll()
-|paisesFacade.removeAll();
+|paisesFacade.deleteAll();
 |Elimina todos los documentos de una colección
 |-
 |Boolean drop()
