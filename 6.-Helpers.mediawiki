@@ -1,8 +1,8 @@
 ==Helpers==
 === Usa busquedas con filtros ===
-
-==  List<T> helpers(String predicate, String key, String value,Document... docSort) ==
-=== Permite usar funciones en las busquedas ===
+----
+===  List<T> helpers(String predicate, String key, String value,Document... docSort) ===
+==== Permite usar funciones en las busquedas ====
 
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
@@ -17,4 +17,38 @@
 |-
 | style="text-align: center;" |list =  paisesFacade.helpers("lt","Poblacion", “200”,new Document("Pais",1));
 | style="text-align: right;" |Busca la población menor de 200 ordenado por Pais
+|}
+----
+=== public List<T> findHelperSort(String predicate, Document doc, String key, String value)  ===
+==== Ordena ascendente o descendente ====
+{| class="wikitable"
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+
+|-
+| style="text-align: center;" |list = paisesFacade.findHelperSort(“ascending”,new Document(“Pais”,”panama”),”Siglas”,”pa”);
+| style="text-align: right;" |Busca con Helpers y ordena ascendente o decentemente.
+predicate(ascending, descending)
+|-
+| style="text-align: center;" |list = paisesFacade.findHelperSort(“descending”,new Document(“Pais”,”panama”),”Siglas”,”pa”);
+| style="text-align: right;" |Búsqueda descendente
+|}
+=== Operadores Logicos ===
+==== public List<T> findBy(Document doc, Document... docSort)  ====
+===== Permite usar AND/OR =====
+{| class="wikitable"
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+
+|-
+| style="text-align: center;" |list =paisesFacade.findBy(
+                new Document("Siglas", "cu").append("Continente.Idcontinente","5") );
+| style="text-align: right;" |AND Busca el pais cuya sigla sea cu y el idcontiente 5 sin ordenar
+|-
+| style="text-align: center;" | list = paisesFacade.findBy(
+              new Document( new Document("$or", asList(new Document("Siglas", "cu"),
+                new Document("Continente.Idcontinente", "5")))),
+                new Document(“Pais”,1));
+
+| style="text-align: right;" |OR Siglas igual a cu o idcontinente igual a 5 ordenado por Pais
 |}
