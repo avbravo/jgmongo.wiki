@@ -1,7 +1,12 @@
 Welcome to the jgmongo wiki!
 Jgmongo
 is a Java  Object Mapper for MongoDB 
+-----------------------------------------------------
+Basado en Java Driver for MongoDB
+https://docs.mongodb.com/getting-started/java/client/
 
+GSon
+-----------------------------------------------------
 # JGMongo
 **1.Add to pom.xml**
 
