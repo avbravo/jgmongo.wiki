@@ -1,6 +1,6 @@
-=== Remove ===
+== Remove ==
 ----
-=== Delete ===
+
 
 {| class="wikitable"
 !Método
