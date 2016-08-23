@@ -73,10 +73,97 @@ Implementa Filters
 ! style="text-align: right;" | Descripcion
 |-
 |Bson filter = Filters.and(
-        Filters.exists("Poblacion"),
-        Filters.nin("Poblacion", 0,8579)
+      Filters.exists("Poblacion"),
+     Filters.nin("Poblacion", 0,8579)
 );
 | style="text-align: center;" |List<Paises> list =paisesFacade.findBy(filter);
 | style="text-align: right;" | Busca que exista el campo Población y que no tenga valores de 0 o 8579
 
 |}
+
+
+== Información de Referencia ==
+
+=== Comparación ====
+{| class="wikitable"
+!Metodo
+! style="text-align: center;" | Descripción
+|-
+|eq
+| style="text-align: center;" | Matches values that are equal to a specified value.
+|-
+|gt
+| style="text-align: center;" | Matches values that are greater than a specified value.
+|-
+|gte
+| style="text-align: center;" | Matches values that are greater than or equal to a specified value.
+|-
+|lt
+| style="text-align: center;" |Matches values that are less than a specified value
+|-
+|lte
+| style="text-align: center;" |  Matches values that are less than or equal to a specified value.
+|-
+|ne
+| style="text-align: center;" |Matches all values that are not equal to a specified value.
+|-
+|in
+| style="text-align: center;" | Matches any of the values specified 
+|-
+|nin
+| style="text-align: center;" | Matches none of the values specified in an array
+
+|}
+
+=== LOGICAL ====
+{| class="wikitable"
+!Metodo
+! style="text-align: center;" | Descripción
+|-
+|and 
+| style="text-align: center;" | Joins filters with a logical AND and selects all documents that match the conditions of both filters.
+|-
+|or
+| style="text-align: center;" | Joins filters with a logical OR and selects all documents that match the conditions of either filters.
+|-
+|not
+| style="text-align: center;" | Inverts the effect of a query expression and selects documents that do not match the filter.
+|-
+|nor 
+| style="text-align: center;" | Joins filters with a logical NOR and selects all documents that fail to match both filters.
+|}
+
+
+
+
+
+Arrays
+
+all
+Matches arrays that contain all elements specified in the query
+elemMatch
+ Selects documents if element in the array field matches all the specified $elemMatch conditions
+size
+Selects documents if the array field is a specified size
+
+
+Elements
+
+exists
+Selects documents that have the specified field.
+type
+Selects documents if a field is of the specified type.
+
+Evaluation
+The evaluation operator methods include:
+https://docs.mongodb.com/manual/reference/operator/query/text/
+
+mod
+Performs a modulo operation on the value of a field and selects documents with a specified result.
+regex
+Selects documents where values match a specified regular expression
+text
+Selects documemts matching a full-text search expression
+where
+Matches documents that satisfy a JavaScript expression.
+
