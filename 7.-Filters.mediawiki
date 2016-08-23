@@ -1,5 +1,6 @@
 ===Filters===
-Guia de referencias de Filters en MongoDB
+Guía de referencias de Filters en MongoDB
+
 http://mongodb.github.io/mongo-java-driver/3.0/builders/filters/
 
 
@@ -62,10 +63,20 @@ Implementa Filters
 | style="text-align: center;" |List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
 | style="text-align: right;" | Selecciona todos los documentos con un arreglo Provincias que contienen ambas palabras "Los Santos" y "Herrera":
 
+|}
+----
+=== Elements ===
+
+{| class="wikitable"
+!Definir Filter
+! style="text-align: center;" | Invocación
+! style="text-align: right;" | Descripcion
 |-
-|
-| style="text-align: center;" |
-| style="text-align: right;" | 
+|Bson filter = Filters.and(
+        Filters.exists("Poblacion"),
+        Filters.nin("Poblacion", 0,8579)
+);
+| style="text-align: center;" |List<Paises> list =paisesFacade.findBy(filter);
+| style="text-align: right;" | Busca que exista el campo Población y que no tenga valores de 0 o 8579
 
 |}
-
