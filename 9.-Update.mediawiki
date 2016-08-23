@@ -76,8 +76,8 @@ El contenido anterior del documento era {Pais, Siglas, Logo,Poblacion }, busca e
 |paisesFacade.replaceOne(filter,
     new Document("Logor","http://www.myfoto.com")
    .append("Poblacion",186));
+|-
 |Reemplaza un documento por otro con contenido diferente. 
 El contenido anterior del documento era {Pais, Siglas, Logo,Poblacion }, busca por el Filter especificado si lo encuentra  pais con las siglas su y al aplicar el  replaceOne() queda con la estructura nueva
 { Logo,Poblacion}, elimando los campos anteriores. El id que genera MongoDB nunca se cambia.
-|
 |}
