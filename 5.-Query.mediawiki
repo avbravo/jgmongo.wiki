@@ -34,7 +34,7 @@ Busca por un campo y su valor
 | style="text-align: right;" | Devuelve todos los documentos
 |-
 
-| style="text-align: center;" | List < Paises > list = paisesFacade.findAll(new Document("Siglas","pa");
+| style="text-align: center;" | List < Paises > list = paisesFacade.findAll(new Document("Siglas",1);
 | style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente por pais
 |}
 ----
