@@ -8,6 +8,8 @@
 * Crear método toPojo()
 
 
+**Ejemplo:**
+
 import com.google.gson.annotations.SerializedName;
 
 import com.jgmongo.anotaciones.Id;
