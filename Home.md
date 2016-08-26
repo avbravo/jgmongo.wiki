@@ -1,4 +1,4 @@
-# JGMmongo
+# JGMongo
 Java  Object Mapper for MongoDB
 
 #Based in:
