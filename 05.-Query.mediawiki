@@ -10,6 +10,24 @@ Busca por llave Primaria
 | style="text-align: center;" | paises = paisesFacade.findById(paises);
 | style="text-align: right;" | Busca el documento por la llave primaria.
 |}
+
+Ejemplo:
+
+paises.setSiglas("pa");
+
+if(paisesFacade.findById(paises) != null){
+
+// Existe un pais con esa llave primaria
+
+}
+
+else{
+
+// no existe un pais con esa llave primaria
+
+}
+
+
 ----
 == T find(String key, String value) ==
 Busca por un campo y su valor
