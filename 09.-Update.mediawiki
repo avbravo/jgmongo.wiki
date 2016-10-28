@@ -7,7 +7,6 @@ Actualizar los documentos
 
 {| class="wikitable"
 !Método
-!Descripción
 |-
 |paisesFacade.update(paises);
 |Actualiza el país, busca internamente la llave primaria y actualiza el documento.
