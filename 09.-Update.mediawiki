@@ -20,7 +20,9 @@ Actualizar los documentos
 !Descripción
 |-
 |paisesFacade.updateOne(new Document("Siglas","es"),new Document("$set", new Document("Logo","http://www.myfoto.com")));
+|-
 |Actualiza el documento en base al documento de búsqueda de la siglas del país es Pa, y reemplaza el logo.
+|-
 |-
 | paisesFacade.updateOne(new Document("Siglas","es"),
     new Document("$set", new Document("Logo","http://www.myfoto.com")
