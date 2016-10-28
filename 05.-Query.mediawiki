@@ -109,8 +109,8 @@ Busca por un campo y su valor
 
 ----
 == BUSQUEDA EN DOCUMENTOS EMBEBIDOS ==
-== List< T > findLike(String key, String value, Document... docSort) ==
-=== Si tenemos un documento embedido  ===
+=== List< T > findLike(String key, String value, Document... docSort) ===
+==== Si tenemos un documento embedido  ====
 Vehiculos{
 {
   "_id" : ObjectId("57e97d7fb2a08a4a415601d2"),
