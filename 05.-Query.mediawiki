@@ -1,7 +1,10 @@
-==Query==
+= Query =
+Esta sección define los métodos para consultas de documentos.
+
+
 ----
-== Busca por llave Primaria ==
-=== T findById(T t2) ===
+= Busca por llave Primaria =
+== T findById(T t2) ==
 
 
 {| class="wikitable"
@@ -30,8 +33,8 @@ else{
 
 
 ----
-== Buscar por cualquier atributo (key,value) ==
-=== T find(String key, String value) ===
+= Buscar por cualquier atributo (key,value) =
+== T find(String key, String value) ==
 
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
@@ -43,9 +46,12 @@ else{
 | style="text-align: center;" |paises = paisesFacade.find("Id", 0);
 | style="text-align: right;" | Busca atributo entero
 |}
+
 ----
+=  Buscar todos los documentos =
 == List< T > findAll(Document... docSort) ==
-=== Retorna todos los documentos ===
+Retorna todos los documentos 
+
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
 ! style="text-align: right;" | Descripcion
@@ -57,10 +63,13 @@ else{
 | style="text-align: center;" | List < Paises > list = paisesFacade.findAll(new Document("Siglas",1);
 | style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente por pais
 |}
+
 ----
-== Buscar por cualquier atributo mediante un Diocumento ==
-=== List< T > findBy(Document doc, Document... docSort) ===
-==== Document doc representa al Documento a buscar. docSort opcional Documento a ordenar. Retorna un List < T > ====
+= Buscar por cualquier atributo mediante un Diocumento =
+== List< T > findBy(Document doc, Document... docSort) ==
+
+ Document doc representa al Documento a buscar. docSort opcional Documento a ordenar. Retorna un List < T > 
+
 {| class="wikitable"
 !Ejemplo
 ! style="text-align: center;" | Descripcion
@@ -94,9 +103,12 @@ else{
 | style="text-align: right;" |Busca en el documento los que la población sea igual a 800
 
 |}
+
 ----
+= Busquedas like =
 == List< T > findLike(String key, String value, Document... docSort) ==
-=== Funciona como el  like "%s" en SQL ===
+Funciona como el  like "%s" en SQL
+
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
 ! style="text-align: right;" | Descripcion
@@ -111,9 +123,9 @@ else{
 
 
 ----
-== BUSQUEDA EN DOCUMENTOS EMBEBIDOS ==
+= BUSQUEDA EN DOCUMENTOS EMBEBIDOS =
 === List< T > findLike(String key, String value, Document... docSort) ===
-==== Si tenemos un documento embedido  ====
+Buesqueda en un documento embebido
 Vehiculos{
 {
   "_id" : ObjectId("57e97d7fb2a08a4a415601d2"),
@@ -145,8 +157,7 @@ Buscamos el objeto embebido y luego lo buscamos en vehiculos.
               vehiculosList = vehiculosFacade.findBy(new Document("Clientes",clientes.toDocument(clientes)));
 
 ----
-= count() =
-== Contador de documentos en una coleccion ==
- ===  public Integer count()  === 
+= Contador de documentos en una coleccion =
+==  public Integer count()  ==
 
 Integer n = paisesFacade.count();
