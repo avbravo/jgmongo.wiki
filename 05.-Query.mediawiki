@@ -108,7 +108,7 @@ Busca por un campo y su valor
 
 
 ----
-=== DOCUMENTOS EMBEBIDOS ===
+== BUSQUEDA EN DOCUMENTOS EMBEBIDOS ==
 == List< T > findLike(String key, String value, Document... docSort) ==
 === Si tenemos un documento embedido  ===
 Vehiculos{
