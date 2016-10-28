@@ -64,7 +64,6 @@ Se actualiza el Logo y la Población.
 ==== Integer replaceOne(String key, String value, Document docUpdate)  ====
 {| class="wikitable"
 !Método
-!Descripción
 |-
 | paisesFacade.replaceOne("Siglas","cu",
     new Document("Logor","http://www.myfoto.com")
