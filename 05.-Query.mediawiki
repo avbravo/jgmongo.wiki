@@ -1,7 +1,8 @@
 ==Query==
 ----
-== T findById(T t2) ==
-Busca por llave Primaria
+== Busca por llave Primaria ==
+=== T findById(T t2) ===
+
 
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
@@ -29,8 +30,9 @@ else{
 
 
 ----
-== T find(String key, String value) ==
-Busca por un campo y su valor
+== Buscar por cualquier atributo (key,value) ==
+=== T find(String key, String value) ===
+
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
 ! style="text-align: right;" | Descripcion
@@ -56,8 +58,9 @@ Busca por un campo y su valor
 | style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente por pais
 |}
 ----
-== List< T > findBy(Document doc, Document... docSort) ==
-=== Document doc representa al Documento a buscar. docSort opcional Documento a ordenar. Retorna un List < T > ===
+== Buscar por cualquier atributo mediante un Diocumento ==
+=== List< T > findBy(Document doc, Document... docSort) ===
+==== Document doc representa al Documento a buscar. docSort opcional Documento a ordenar. Retorna un List < T > ====
 {| class="wikitable"
 !Ejemplo
 ! style="text-align: center;" | Descripcion
