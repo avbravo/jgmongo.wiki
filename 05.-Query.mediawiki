@@ -105,3 +105,44 @@ Busca por un campo y su valor
 | style="text-align: center;" |List< Paises > list = paisesFacade.findByLike(“Pais”,“pan”,new Document(“Pais”,1));
 | style="text-align: right;" |Funciona como el  like "%s" en SQL busca Documentos donde el campo Pais inicie por pan y ordena  el resultado
 |}
+
+
+----
+=== DOCUMENTOS EMBEBIDOS ===
+== List< T > findLike(String key, String value, Document... docSort) ==
+=== Si tenemos un documento embedido  ===
+Vehiculos{
+{
+  "_id" : ObjectId("57e97d7fb2a08a4a415601d2"),
+  "Placa" : "848526",
+  "Tipovehiculo" : { },
+  "Marca" : "Toyot ",
+  "Modelo" : "S/E",
+  "Motor" : "m1",
+  "Chasis" : "c1",
+
+  "Clientes" : {
+    "Cedula" : "01",
+    "Nombre" : "ANA PEREZ",
+    "Email" : "",
+    "Direccion" : "PANAMA"
+
+  },
+  "Kmrecorrido" : 233,
+  "Fechaultimomantenimiento" : "Sep 26, 2016 12:00:00 PM",
+
+}
+
+Desamos buscar los vehículos que pertenezcan a ese cliente que es un campo embebido
+
+           Clientes clientes = new Clientes();
+            clientes.setCedula(cliente.getIdcliente());
+            clientes.setCelular(cliente.getCelular());
+            clientes.setDireccion(cliente.getDireccion());
+            clientes.setEmail(cliente.getEmail());
+            clientes.setMunicipio(cliente.getIdmunicipio().getMunicipio());
+            clientes.setNombre(cliente.getNombre());
+            clientes.setCorregimiento(cliente.getIdcorregimiento().getCorregimiento());
+            clientes.setProvincia(cliente.getIdprovincia().getProvincia());
+              vehiculosList.removeAll(vehiculosList);
+              vehiculosList = vehiculosFacade.findBy(new Document("Clientes",clientes.toDocument(clientes)));
