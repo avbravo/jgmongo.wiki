@@ -135,6 +135,8 @@ Vehiculos{
 
 Desamos buscar los vehículos que pertenezcan a ese cliente que es un campo embebido
 
-           
-              vehiculosList.removeAll(vehiculosList);
+Buscamos el objeto embebido y luego lo buscamos en vehiculos.
+
+           Clientres clientes = clientesFacade.findBy("Cedula","01");
+       
               vehiculosList = vehiculosFacade.findBy(new Document("Clientes",clientes.toDocument(clientes)));
