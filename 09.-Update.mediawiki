@@ -16,7 +16,6 @@ Actualizar los documentos
 
 {| class="wikitable"
 !Método
-!Descripción
 |-
 |paisesFacade.updateOne(new Document("Siglas","es"),new Document("$set", new Document("Logo","http://www.myfoto.com")));
 |-
@@ -43,16 +42,18 @@ Actualizar los documentos
 
 {| class="wikitable"
 !Método
-!Descripción
 |-
 |paisesFacade.updateMany(new Document("Pais","Cuba"),
   new Document("$set", new Document("Logo","http://www.myfoto.com")
   .append("Poblacion",186)));
+|-
 |Actualiza múltiples documentos. Todos los documentos que tienen Pais = Cuba se actualiza el Logo y la Población.
+
 |-
 |paisesFacade.updateMany(new Document("Pais","Cuba").append(“Activo”,”si”),
     new Document("$set", new Document("Logo","http://www.myfoto.com")
    .append("Poblacion",186)));
+|-
 |Actualiza múltiples documentos. Todos los documentos que tienen Pais = Cuba y Activo = si.
 Se actualiza el Logo y la Población.
 |}
