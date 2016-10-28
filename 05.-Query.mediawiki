@@ -143,3 +143,10 @@ Buscamos el objeto embebido y luego lo buscamos en vehiculos.
            Clientres clientes = clientesFacade.findBy("Cedula","01");
        
               vehiculosList = vehiculosFacade.findBy(new Document("Clientes",clientes.toDocument(clientes)));
+
+----
+= count() =
+== Contador de documentos en una coleccion ==
+ ===  public Integer count()  === 
+
+Integer n = paisesFacade.count();
