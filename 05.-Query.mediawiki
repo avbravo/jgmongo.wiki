@@ -19,7 +19,27 @@ Ejemplo:
 
 paises.setSiglas("pa");
 
-if(paisesFacade.findById(paises) != null){
+
+
+= Busca por llave Primaria =
+== T findById(Document doc) ==
+
+
+{| class="wikitable"
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+|-
+| style="text-align: center;" | paises = paisesFacade.findById(new Document("Siglas","pa"));
+| style="text-align: right;" | Busca el documento por la llave primaria.
+|}
+
+Ejemplo:
+
+paises.setSiglas("pa");
+
+
+
+if(paisesFacade.findById((new Document("Siglas","pa")) != null){
 
 // Existe un pais con esa llave primaria
 
