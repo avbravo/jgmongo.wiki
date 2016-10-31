@@ -35,9 +35,6 @@ paises.setSiglas("pa");
 
 Ejemplo:
 
-paises.setSiglas("pa");
-
-
 
 if(paisesFacade.findById((new Document("Siglas","pa")) != null){
 
