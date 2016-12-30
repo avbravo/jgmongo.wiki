@@ -49,6 +49,21 @@ else{
 }
 
 
+
+----------------------------
+Paises p =paisesFacade.findById(new Document("Siglas",paises.getSiglas()));
+
+        if(p.getSiglas() != null){
+
+          //Existe un registro con ese id
+
+           return " ";
+
+        }
+
+
+
+
 ----
 = Buscar por cualquier atributo (key,value) =
 == T find(String key, String value) ==
