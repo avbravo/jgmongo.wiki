@@ -18,21 +18,25 @@ Implementa Filters
 | Busca el documento con Pais = Cuba sin ordenar
 
 |-
+
 |Bson filter =Filters.eq("Logo","");
 |List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
 |Filtra todos los documentos con Logo = “” y los ordena por país.
 
 |-
+
 |Bson filter =Filters.and(Filters.eq("Logo",""), Filters.eq("Poblacion",8579));
 |List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
 |AND Busca por la condicion Logo = “” y Poblacion =8579
 
 |-
+
 |Bson filter =Filters.or(Filters.eq("Logo",""), Filters.eq("Poblacion",8579));
 |List< Paises > list =paisesFacade.findBy(filter,new Document("Pais",1));
 |OR Busca documentos con Logo =”” o Población 8579
 
 |-
+
 |Bson filter =Filters.and(
     Filters.or(
     Filters.eq("Poblacion", 8579),
