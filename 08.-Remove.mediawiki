@@ -8,11 +8,11 @@
 !Descripción
 |-
 |Boolean deleteOne(Document doc)
-|paisesFacade.deleteOne(paises.toDocument());
+|paisesFacade.deleteOne(new Document("Siglas",paises.getSiglas()));
 |Elimina el documento
 |-
 |Integer deleteMany(Document doc)
-|paisesFacade.deleteMany(paises.toDocument());
+|paisesFacade.deleteMany(new Document("Siglas",paises.getSiglas()));
 |Elimina todos los documentos que tengan esa condición
 |-
 |Integer deleteAll()
