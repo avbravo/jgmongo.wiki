@@ -33,7 +33,7 @@ It works similar to JPA,
 
 [11. Fechas](https://github.com/avbravo/jgmongo/wiki/11.-Fechas)
 
-[12. Arrays-en-documentos-](https://github.com/avbravo/jgmongo/wiki/12.-Arrays-en-documentos-con-Mongodb-con-JGMongo)
+[12. Arrays-en-documentos-](https://github.com/avbravo/jgmongo/wiki/12.-Arrays-en-documentos)
 ***
 
 
