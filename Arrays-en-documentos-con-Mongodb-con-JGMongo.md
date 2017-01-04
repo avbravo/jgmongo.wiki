@@ -13,6 +13,35 @@ Documentos de Paises y Sedes.
 ![](https://2.bp.blogspot.com/-Tp5xoHhsJLQ/WG0QKB9QmJI/AAAAAAAAICY/_xKLUKYpgAclpJ_NcrJCab1Tg9qJzXOuACLcB/s320/s.png)
 
 
+## Tenemos dos colecciones: paises con información como esta:
+@Getter
+
+@Setter
+
+public class Paises extends GenericBeans {
+
+@Id
+
+    @SerializedName("Siglas")
+
+    private String siglas;
+
+    @SerializedName("Pais")
+
+    private String pais;
+
+    @SerializedName("Logo")
+
+    private String logo;
+
+
+
+![](https://1.bp.blogspot.com/-X333HjSBH_0/WG0PeSxg1RI/AAAAAAAAICM/JFueq3r8WZIiWkKCCA8yM6lnElXLWkQnACLcB/s320/pasies.png)
+
+
+
+y el documento sedes:
+
 @Getter
 
 @Setter
@@ -31,6 +60,8 @@ public class Sedes extends GenericBeans {
 @SerializedName("Paises")
 
     private List<Paises> paises;
+
+
 
 
 
@@ -71,3 +102,6 @@ public class Sedes extends GenericBeans {
         }
 
     }
+
+
+![](https://4.bp.blogspot.com/-QjjwVTNSbP8/WG0TDjM672I/AAAAAAAAICo/Wd_Z3PZxJ9UkI7xBvouOV3-sHI79tJWoACLcB/s320/sedes.png)
