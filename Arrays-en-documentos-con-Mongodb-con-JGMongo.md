@@ -1,6 +1,8 @@
 # Arrays en documentos con Mongodb con JGMongo
 Un documento en MongoDB, es una estructura compuesta por pares (key, value).
 
+![](https://4.bp.blogspot.com/-mYzvzejQJnQ/WG0Of7JSOOI/AAAAAAAAICA/1Q5nNvqET0AbYmKrQIE9lceMpeQOqJSiQCLcB/s1600/arrays.png)
+
 @Getter
 
 @Setter
