@@ -32,6 +32,8 @@ It works similar to JPA,
 [10. CreateIndex](https://github.com/avbravo/jgmongo/wiki/10.-CreateIndex)
 
 [11. Fechas](https://github.com/avbravo/jgmongo/wiki/11.-Fechas)
+
+[12. Fechas](https://github.com/avbravo/jgmongo/wiki/Arrays-en-documentos-con-Mongodb-con-JGMongo)
 ***
 
 
