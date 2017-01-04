@@ -5,7 +5,11 @@ Un documento en MongoDB, es una estructura compuesta por pares (key, value).
 
 
 En esta ocasión mostrare como manejar Arrays de documentos mediante jgmongo 
+
+![](https://4.bp.blogspot.com/-ySKZk8G4lHw/WG0PJj2oKJI/AAAAAAAAICE/JVP69OJWtV45jwtcf_xFsMlz64YvsvGJwCLcB/s1600/sedes.png)
+
 Documentos de Paises y Sedes.
+
 ![](https://2.bp.blogspot.com/-Tp5xoHhsJLQ/WG0QKB9QmJI/AAAAAAAAICY/_xKLUKYpgAclpJ_NcrJCab1Tg9qJzXOuACLcB/s320/s.png)
 
 
