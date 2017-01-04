@@ -1,0 +1,61 @@
+# Arrays en documentos con Mongodb con JGMongo
+Un documento en MongoDB, es una estructura compuesta por pares (key, value).
+
+@Getter
+
+@Setter
+
+public class Sedes extends GenericBeans {
+
+    @Id
+    @SerializedName("Idsede")
+
+    private String idsede;
+
+    @SerializedName("Sede")
+
+    private String sede;
+
+@SerializedName("Paises")
+
+    private List<Paises> paises;
+
+
+
+# Programa Principal
+  public static void main(String[] args) {
+
+        // TODO code application logic here
+
+        try {
+
+            PaisesFacade paisesFacade = new PaisesFacade();
+
+            SedesFacade sedesFacade = new SedesFacade();
+
+            List<Paises> list = new ArrayList<>();
+
+            list = paisesFacade.findAll();
+
+            if (!list.isEmpty()) {
+
+                Sedes sedes = new Sedes();
+
+                sedes.setIdsede("s-1");
+
+                sedes.setSede("Sede 1");
+
+                sedes.setPaises(list);
+
+                sedesFacade.save(sedes);
+
+            }
+
+        
+        } catch (Exception e) {
+
+            System.out.println("error " + e.getLocalizedMessage());
+
+        }
+
+    }
