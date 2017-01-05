@@ -35,7 +35,7 @@ It works similar to JPA,
 
 [12. Arrays-en-documentos-](https://github.com/avbravo/jgmongo/wiki/12.-Arrays-en-documentos)
 
-[13. Arrays-en-documentos-](https://github.com/avbravo/jgmongo/wiki/13.---Ejemplo-con-autoincrementable)
+[13. FindOneAndUpdate Ejemplo-con-autoincrementable](https://github.com/avbravo/jgmongo/wiki/13.-FindOneAndUpdate--Ejemplo-con-autoincrementable)
 ***
 
 
