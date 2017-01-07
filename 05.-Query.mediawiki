@@ -96,6 +96,28 @@ Retorna todos los documentos
 | style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente por pais
 |}
 
+
+----
+=  Buscar todos los documentos =
+==     public List<T> findBy(String key, String value, Document... docSort) { ==
+Retorna todos los documentos que coincidan con el criterio
+
+{| class="wikitable"
+! style="text-align: center;" | Ejemplo
+! style="text-align: right;" | Descripcion
+|-
+| style="text-align: center;" | List < Paises > list = paisesFacade.findBy("Activo","si");
+| style="text-align: right;" | Devuelve todos los documentos que Activo sea == si
+|-
+
+| style="text-align: center;" | List < Paises > list = paisesFacade.findBy("Activo","si",new Document("Siglas",1);
+| style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente que activo sea == 1
+|}
+
+
+
+
+
 ----
 = Buscar por cualquier atributo mediante un Diocumento =
 == List< T > findBy(Document doc, Document... docSort) ==
