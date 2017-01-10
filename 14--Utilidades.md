@@ -14,6 +14,9 @@ Agregue al archivo pom.xml
 
 	</repositories>
 
+**Uso**
+
+  JsfUtil.addErrorMessage()
 
 
 
@@ -28,4 +31,9 @@ Agregue la dependencia
 	    <version>0.1</version>
 
 	</dependency>
+
+**Uso**
+
+  JsfUtil.addErrorMessage();
+
 
