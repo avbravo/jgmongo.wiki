@@ -114,12 +114,20 @@ Retorna todos los documentos que coincidan con el criterio
 | style="text-align: right;" | Devuelve todos los documentos ordenados ascendentemente mientras que activo sea == 1
 |}
 
+----
+= Parametros =
+
+public List<T> findBy(String key, Date value, Document... docSort)
 
 
+public List<T> findBy(String key, Integer value, Document... docSort) 
+
+
+public List<T> findBy(String key, Object value, Document... docSort)
 
 
 ----
-= Buscar por cualquier atributo mediante un Diocumento =
+= Buscar por cualquier atributo mediante un Documento =
 == List< T > findBy(Document doc, Document... docSort) ==
 
  Document doc representa al Documento a buscar. docSort opcional Documento a ordenar. Retorna un List < T > 
