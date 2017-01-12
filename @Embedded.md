@@ -14,7 +14,7 @@ public class Provincias extends GenericBeans {
 
     private String provincia;
 
-   ** @Embedded**
+   **@Embedded**
 
     @SerializedName("Paises")
 
