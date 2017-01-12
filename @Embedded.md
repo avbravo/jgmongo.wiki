@@ -2,6 +2,8 @@
 
 Especifica documentos embebidos dentro de Otro.
 
+En este ejemplo el contenido de Pais se almacena dentro del documento Provincias
+
 public class Provincias extends GenericBeans {
 
     @Id
