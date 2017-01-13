@@ -96,6 +96,16 @@ Paises p =paisesFacade.findById(new Document("Siglas",paises.getSiglas()));
 | style="text-align: right;" | Busca atributo entero
 |}
 
+ Paises p = paisesFacade.find("Siglas", "x1");
+
+            if(p == null){
+                System.out.println("no hay paises con siglas "+paises.getSiglas());
+
+            }else{
+
+                System.out.println("paises: "+p.toString());
+            }
+
 ----
 =  Buscar todos los documentos =
 == List< T > findAll(Document... docSort) ==
