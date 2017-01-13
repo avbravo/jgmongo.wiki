@@ -134,13 +134,13 @@ Retorna todos los documentos que coincidan con el criterio
 ----
 = Parametros =
 
-public List<T> findBy(String key, Date value, Document... docSort)
+==  public List<T> findBy(String key, Date value, Document... docSort) ==
 
 
-public List<T> findBy(String key, Integer value, Document... docSort) 
+== public List<T> findBy(String key, Integer value, Document... docSort)  ==
 
 
-public List<T> findBy(String key, Object value, Document... docSort)
+== public List<T> findBy(String key, Object value, Document... docSort) ==
 
 
 ----
