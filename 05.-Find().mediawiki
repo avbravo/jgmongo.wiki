@@ -1,4 +1,4 @@
-= Query =
+= Find() =
 Esta sección define los métodos para consultas de documentos.
 
 
