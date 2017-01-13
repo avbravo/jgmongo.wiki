@@ -6,6 +6,23 @@ Esta sección define los métodos para consultas de documentos.
 = Busca por llave Primaria =
 == T findById(T t2) ==
 
+Paises paises = new Paises();
+
+paises.setSiglas("1");
+
+Paises p = paisesFacade.findBy(paises);
+
+if( p.getSiglas() == null){
+
+    //no existe un pais con esas siglas
+}
+
+else{
+     
+   //p.toString();
+
+}
+
 
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
