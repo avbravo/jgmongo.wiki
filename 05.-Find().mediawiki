@@ -84,6 +84,11 @@ Paises p =paisesFacade.findById(new Document("Siglas",paises.getSiglas()));
 ----
 = Buscar por cualquier atributo (key,value) =
 == T find(String key, String value) ==
+    
+Devuelve null  si no lo encuentra 
+
+Devuelve el Objeto T si lo encuentra.
+
 
 {| class="wikitable"
 ! style="text-align: center;" | Ejemplo
@@ -96,10 +101,11 @@ Paises p =paisesFacade.findById(new Document("Siglas",paises.getSiglas()));
 | style="text-align: right;" | Busca atributo entero
 |}
 
- Paises p = paisesFacade.find("Siglas", "x1");
+ Paises p = paisesFacade.find("Siglas", "pa");
 
             if(p == null){
-                System.out.println("no hay paises con siglas "+paises.getSiglas());
+              
+                  //no hay un documento de pais con esa condicion
 
             }else{
 
