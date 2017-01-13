@@ -84,6 +84,10 @@ Paises p =paisesFacade.findById(new Document("Siglas",paises.getSiglas()));
 ----
 = Buscar por cualquier atributo (key,value) =
 == T find(String key, String value) ==
+
+== T find(String key, Integer value) ==
+
+== T find(String key, Object value) ==
     
 Devuelve null  si no lo encuentra 
 
