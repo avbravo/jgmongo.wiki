@@ -9,7 +9,7 @@
 ! style="text-align: right;" | Descripcion
 
 |-
-| style="text-align: center;" |list = paisesFacade.helpers("eq","Pais",pais)
+| style="text-align: center;" |list = paisesFacade.helpers("eq","Pais","panama")
 | style="text-align: right;" |predicate eq,gt.lt Busca que sean iguales Se puede ordenar el resultado
 |-
 | style="text-align: center;" |list = paisesFacade.helpers(“eq”,”provincias.provincia”,”Los Santos”)
